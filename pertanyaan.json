@@ -1,0 +1,282 @@
+[
+    {
+        "no": 1,
+        "pertanyaan_asli": "どうしてこのしごとをえらびますか",
+        "arti_pertanyaan": "Kenapa memilih pekerjaan ini?",
+        "jawaban_jepang": "溶接と鋳鉄に関わる建設の経験があり、日本でそのスキルを広げたいからです。",
+        "furigana": "ようせつと ちゅうてつに かかわる けんせつの けいけんがあり、にほんで そのスキルを ひろげたいからです。",
+        "arti_jawaban": "Karena saya memiliki pengalaman di pengelasan dan konstruksi pembuatan besi cor, dan ingin memperluas keterampilan tersebut di Jepang."
+    },
+    {
+        "no": 2,
+        "pertanyaan_asli": "しゅみはなんですか",
+        "arti_pertanyaan": "Apa hobi mu?",
+        "jawaban_jepang": "趣味はアニメを見ることです。そこから日本の文化や言葉に興味を持ちました。",
+        "furigana": "しゅみは アニメを みることです。そこから にほんの ぶんかや ことばに きょうみを もちました。",
+        "arti_jawaban": "Hobi saya menonton anime. Dari sana saya mulai tertarik dengan budaya dan bahasa Jepang."
+    },
+    {
+        "no": 3,
+        "pertanyaan_asli": "がっこうのやすみのひはなにをしていますか",
+        "arti_pertanyaan": "Saat hari libur sekolah apa yang kamu lakukan?",
+        "jawaban_jepang": "田んぼで仕事を手伝ったり、子供たちと一緒に遊んだりしています。体力には自信があります。",
+        "furigana": "たんぼで しごとを てつだったり、こどもたちと いっしょに あそんだりしています。たいりょくには じしんがあります。",
+        "arti_jawaban": "Saya membantu pekerjaan di sawah dan bermain bersama anak-anak. Saya percaya diri dengan stamina fisik saya."
+    },
+    {
+        "no": 4,
+        "pertanyaan_asli": "にほんにいきたいところがありますか",
+        "arti_pertanyaan": "Ada tempat di Jepang yang ingin kamu kunjungi?",
+        "jawaban_jepang": "富士山に行ってみたいです。日本の象徴としてとても有名だからです。",
+        "furigana": "ふじさんに いってみたいです。にほんの しょうちょうとして とても ゆうめいだからです。",
+        "arti_jawaban": "Saya ingin pergi ke Gunung Fuji. Karena sangat terkenal sebagai simbol Jepang."
+    },
+    {
+        "no": 5,
+        "pertanyaan_asli": "もらったきゅうりょうはなんのためですか",
+        "arti_pertanyaan": "Gaji yang kamu dapatkan akan untuk apa?",
+        "jawaban_jepang": "愛する家族への仕送りと、子供たちの将来のために貯金したいからです。",
+        "furigana": "あいする かぞくへの しおくりと、こどもたちの しょうらいのために ちょきんしたいからです。",
+        "arti_jawaban": "Untuk mengirimkan uang kepada keluarga tercinta dan menabung untuk masa depan anak-anak saya."
+    },
+    {
+        "no": 6,
+        "pertanyaan_asli": "しごとのけいけんがありますか、ならったことはなんですか",
+        "arti_pertanyaan": "Apa pengalaman kerjamu? Hal apa yang terbiasa?",
+        "jawaban_jepang": "建設の仕事で溶接をしていました。チームワークを大切にすることに慣れています。",
+        "furigana": "けんせつの しごとで ようせつを していました。チームワークを たいせつにすることに なれています。",
+        "arti_jawaban": "Saya melakukan pengelasan dalam pekerjaan konstruksi. Saya terbiasa mengutamakan kerja sama tim."
+    },
+    {
+        "no": 7,
+        "pertanyaan_asli": "どうしてまえのかいしゃをやめましたか",
+        "arti_pertanyaan": "Kenapa kamu berhenti dari perusahaan sebelumnya?",
+        "jawaban_jepang": "契約期間が満了したためです。また、収入を増やして子供たちに十分な貯金をするため、日本で働くことを決意しました。",
+        "furigana": "けいやくきかんが まんりょうしたためです。また、しゅうにゅうを ふやして こどもたちに じゅうぶんな ちょきんを するため、にほんで はたらくことを けついしました。",
+        "arti_jawaban": "Karena masa kontrak kerja telah berakhir. Selain itu, saya ingin meningkatkan penghasilan agar anak-anak saya memiliki tabungan yang cukup, maka saya bertekad untuk bekerja di Jepang."
+    },
+    {
+        "no": 8,
+        "pertanyaan_asli": "にほんでしんぱいなことはなんですか",
+        "arti_pertanyaan": "Apa yang kamu khawatirkan di Jepang?",
+        "jawaban_jepang": "最初は言葉の壁が心配ですが、毎日一生懸命勉強して早く慣れたいと思います。",
+        "furigana": "さいしょは ことばの かべが しんぱいですが、まいにち いっしょうけんめい べんきょうして はやく なれたいと おもいます。",
+        "arti_jawaban": "Awalnya saya khawatir tentang kendala bahasa, tetapi saya akan belajar giat setiap hari agar cepat terbiasa."
+    },
+    {
+        "no": 9,
+        "pertanyaan_asli": "インドネシアへかえったらなにをしたいですか",
+        "arti_pertanyaan": "Apa yang kamu lakukan setelah pulang ke Indonesia?",
+        "jawaban_jepang": "日本で学んだ技術を活かして、自分の建材店を開きたいです。",
+        "furigana": "にほんで まなんだ ぎじゅつを いかして、じぶんの けんざいてんを ひらきたいです。",
+        "arti_jawaban": "Saya ingin menggunakan teknik yang dipelajari di Jepang untuk membuka toko bahan bangunan sendiri."
+    },
+    {
+        "no": 10,
+        "pertanyaan_asli": "りょうしんのしごとはなんですか",
+        "arti_pertanyaan": "Orang tuamu kerja apa?",
+        "jawaban_jepang": "父は農業をしています。母は主婦です。",
+        "furigana": "ちちは のうぎょうを しています。ははは しゅふです。",
+        "arti_jawaban": "Ayah saya bekerja sebagai petani. Ibu saya adalah ibu rumah tangga."
+    },
+    {
+        "no": 11,
+        "pertanyaan_asli": "にほんにいたらやすみのひはなにをしたいですか",
+        "arti_pertanyaan": "Ketika di Jepang, saat libur mau ngapain?",
+        "jawaban_jepang": "日本語を勉強したり、近くの公園や名所を散策して日本の文化を学びたいです。",
+        "furigana": "にほんごを べんきょうしたり、ちかくの こうえんや めいしょを さんさくして にほんの ぶんかを まなびたいです。",
+        "arti_jawaban": "Saya ingin belajar bahasa Jepang dan berjalan-jalan ke taman atau tempat terkenal di sekitar untuk belajar budaya Jepang."
+    },
+    {
+        "no": 12,
+        "pertanyaan_asli": "しっぱいしたら、なにをしますか",
+        "arti_pertanyaan": "Kalau melakukan kesalahan, apa yang kamu lakukan?",
+        "jawaban_jepang": "すぐに報告して謝罪し、同じ間違いをしないように原因を確認して改善します。",
+        "furigana": "すぐに ほうこくして しゃざいし、おなじ まちがいを しないように げんいんを かくにんして かいぜんします。",
+        "arti_jawaban": "Saya akan segera melapor dan meminta maaf, lalu mencari penyebabnya agar tidak mengulangi kesalahan yang sama."
+    },
+    {
+        "no": 13,
+        "pertanyaan_asli": "しょうらいのゆめはなんですか",
+        "arti_pertanyaan": "Apa mimpi masa depanmu?",
+        "jawaban_jepang": "将来の夢は、老後の生活と子供たちの追加収入のために、建材店を開くことです。",
+        "furigana": "しょうらいの ゆめは、ろうごの せいかつと こどもたちの ついかしゅうにゅうのために、けんざいてんを ひらくことです。",
+        "arti_jawaban": "Mimpi saya di masa depan adalah membuka usaha toko bangunan untuk kehidupan masa tua dan penghasilan tambahan untuk anak-anak saya."
+    },
+    {
+        "no": 14,
+        "pertanyaan_asli": "われわれのかいしゃについてなにがしりたいですか",
+        "arti_pertanyaan": "Apa yang ingin Anda ketahui tentang perusahaan kami?",
+        "jawaban_jepang": "現場の雰囲気や、仕事で最も大切にされていることは何でしょうか。",
+        "furigana": "げんばの ふんいきや、しごとで もっとも たいせつに されていることは なんでしょうか。",
+        "arti_jawaban": "Bagaimana suasana di lokasi kerja dan hal apa yang paling dipentingkan dalam bekerja di perusahaan Anda?"
+    },
+    {
+        "no": 15,
+        "pertanyaan_asli": "かぞくはなんにんいますか、日本にいたらさびしくないですか",
+        "arti_pertanyaan": "Keluarga ada berapa orang, apakah tidak kesepian?",
+        "jawaban_jepang": "家族は私と妻、二人の息子の四人です。寂しい時もあると思いますが、愛する家族の生活を良くすると決意しましたので、仕事に支障が出ないよう全力で頑張ります。",
+        "furigana": "かぞくは わたしと つま、ふたりの むすこの よにんです。さびしいときも あると おもいますが、あいする かぞくの せいかつを よくすると けついしましたので、しごとに ししょうが でないよう ぜんりょくで がんばります。",
+        "arti_jawaban": "Keluarga saya ada 4 orang: saya, istri saya, dan dua anak laki-laki. Pasti ada kalanya merasa kesepian, tetapi saya bertekad untuk memperbaiki keuangan keluarga tercinta, maka saya akan berusaha sekuat tenaga agar tidak mengganggu pekerjaan saya."
+    },
+    {
+        "no": 35,
+        "pertanyaan_asli": "日本にいたらさびしくないですか",
+        "arti_pertanyaan": "apakah tidak kesepian?",
+        "jawaban_jepang": "寂しい時もあると思いますが、愛する家族の生活を良くすると決意しましたので、仕事に支障が出ないよう全力で頑張ります。",
+        "furigana": "さびしいときも あると おもいますが、あいする かぞくの せいかつを よくすると けついしましたので、しごとに ししょうが でないよう ぜんりょくで がんばります。",
+        "arti_jawaban": "Pasti ada kalanya merasa kesepian, tetapi saya bertekad untuk memperbaiki keuangan keluarga tercinta, maka saya akan berusaha sekuat tenaga agar tidak mengganggu pekerjaan saya."
+    },
+    {
+        "no": 16,
+        "pertanyaan_asli": "すきなたべものときらいなたべものは？",
+        "arti_pertanyaan": "Makanan kesukaan dan tidak suka apa?",
+        "jawaban_jepang": "好きな食べ物は鶏肉です。嫌いな食べ物は特にありませんが、豚肉はできるだけ避けるようにしています。",
+        "furigana": "すきな たべものは とりにくです。きらいな たべものは とくに ありませんが、ぶたにくは できるだけ さけるように しています。",
+        "arti_jawaban": "Makanan kesukaan saya adalah daging ayam dan tidak ada makanan yang saya benci, tetapi saya sebisa mungkin menghindari daging babi."
+    },
+    {
+        "no": 17,
+        "pertanyaan_asli": "だんじきといのりするんですか",
+        "arti_pertanyaan": "Apa kamu puasa dan sholat?",
+        "jawaban_jepang": "はい、イスラム教徒ですのでお祈りと断食をしますが、仕事に支障は出しません。",
+        "furigana": "はい、イスラムきょうと ですので おいのりと だんじきを しますが、しごとに ししょうは だしません。",
+        "arti_jawaban": "Ya, saya seorang Muslim jadi saya berdoa dan berpuasa, tetapi saya pastikan itu tidak akan mengganggu pekerjaan."
+    },
+    {
+        "no": 18,
+        "pertanyaan_asli": "しっているにほんぶんかがありますか",
+        "arti_pertanyaan": "Budaya Jepang apa yang kamu ketahui?",
+        "jawaban_jepang": "「お辞儀」や「時間を守ること」など、礼儀を重んじる文化を知っています。",
+        "furigana": "「おじぎ」や「じかんを まもること」など、れいぎを おもんじる ぶんかを しっています。",
+        "arti_jawaban": "Saya tahu budaya yang menghargai kesopanan, seperti 'Membungkuk' dan 'Tepat Waktu'."
+    },
+    {
+        "no": 19,
+        "pertanyaan_asli": "にほんにいたらにほんごべんきょう つづけますか",
+        "arti_pertanyaan": "Kalau ke Jepang, ingin melanjutkan belajar bhs Jepang?",
+        "jawaban_jepang": "はい、もちろんです。仕事のコミュニケーションのために毎日続けます。",
+        "furigana": "はい、もちろんです。しごとの コミュニケーションのために まいにち つづけます。",
+        "arti_jawaban": "Ya, tentu saja. Saya akan terus belajar setiap hari demi komunikasi yang baik saat bekerja."
+    },
+    {
+        "no": 20,
+        "pertanyaan_asli": "にほんでしごとのいがいにはなにをしますか",
+        "arti_pertanyaan": "Di Jepang, selain kerja melakukan apa?",
+        "jawaban_jepang": "自炊をして健康管理に気をつけたり、日本語の勉強をします。",
+        "furigana": "じすいを して けんこうかんりに きをつけたり、にほんごの べんきょうを します。",
+        "arti_jawaban": "Saya akan memasak sendiri untuk menjaga kesehatan, dan belajar bahasa Jepang."
+    },
+    {
+        "no": 21,
+        "pertanyaan_asli": "とくぎはなんですか",
+        "arti_pertanyaan": "Apa keahlian kamu?",
+        "jawaban_jepang": "仕事と語学学習の時間をうまく分けることと、新しいことを早く覚えるのが得意です。",
+        "furigana": "しごとと ごがくがくしゅうの じかんを うまくわけることと、あたらしいことを はやく おぼえるのが とくいです。",
+        "arti_jawaban": "Keahlian saya adalah membagi waktu untuk pekerjaan dan belajar bahasa, serta cepat mempelajari hal-hal yang baru."
+    },
+    {
+        "no": 22,
+        "pertanyaan_asli": "きゅうりょうについてきぼうがありますか",
+        "arti_pertanyaan": "Apakah Anda punya harapan mengenai gaji Anda?",
+        "jawaban_jepang": "会社の規定に従います。一生懸命働いて、それに見合った評価を頂ければ幸いです。",
+        "furigana": "かいしゃの きていに したがいます。いっしょうけんめい はたらいて、それに みあった ひょうかを いただければ さいわいです。",
+        "arti_jawaban": "Saya mengikuti aturan perusahaan. Saya akan bekerja keras dan berharap mendapat penilaian yang sesuai dengan hasil kerja saya."
+    },
+    {
+        "no": 23,
+        "pertanyaan_asli": "どのくらいにほんではたらきたいですか",
+        "arti_pertanyaan": "Berapa lama kamu ingin kerja di Jepang?",
+        "jawaban_jepang": "まずは10年ほど働きたいです。もし御社で特定技能2号への挑戦が可能であれば、より長く働けるよう全力で頑張ります。",
+        "furigana": "まずは じゅうねんほど はたらきたいです。もし おんしゃで とくていぎのう にごうへの ちょうせんが かのうであれば、よりながく はたらけるよう ぜんりょくで がんばります。",
+        "arti_jawaban": "Saya ingin bekerja sekitar 10 tahun. Tetapi jika perusahaan Anda dapat menerima TG2, maka saya akan berusaha sekuat tenaga dengan target meraih gelar Tokutei Ginou 2 agar saya bisa tetap bekerja lebih lama."
+    },
+    {
+        "no": 24,
+        "pertanyaan_asli": "まいにち なんじに おきて なんじに ねますか",
+        "arti_pertanyaan": "Setiap hari jam berapa bangun dan tidur?",
+        "jawaban_jepang": "朝5時に起きて、夜10時に寝ます。",
+        "furigana": "あさ ごじに おきて、よる じゅうじに ねます。",
+        "arti_jawaban": "Bangun jam 5 pagi, tidur jam 10 malam."
+    },
+    {
+        "no": 25,
+        "pertanyaan_asli": "タバコ すいますか いちにち なんぼん ですか",
+        "arti_pertanyaan": "Apa kamu merokok? Berapa batang sehari?",
+        "jawaban_jepang": "はい、一日に7本ほど吸います。しかし、仕事中は絶対に吸いません。",
+        "furigana": "はい、いちにちに ななほんほど すいます。しかし、しごとちゅうは ぜったいに すいません。",
+        "arti_jawaban": "Ya, saya merokok sekitar 7 batang sehari. Namun, saya pastikan tidak akan merokok selama jam kerja."
+    },
+    {
+        "no": 26,
+        "pertanyaan_asli": "いままで ケガや おおきなびょうきとか ありますか",
+        "arti_pertanyaan": "Saat ini, pernah penyakit atau luka besar?",
+        "jawaban_jepang": "いいえ、ありません。健康状態はとても良好です。",
+        "furigana": "いいえ、ありません。けんこうじょうたいは とても りょうこうです。",
+        "arti_jawaban": "Tidak, tidak pernah. Kondisi kesehatan saya sangat baik."
+    },
+    {
+        "no": 27,
+        "pertanyaan_asli": "ちからがありますか",
+        "arti_pertanyaan": "Apakah kamu punya kekuatan?",
+        "jawaban_jepang": "はい、あります。毎日の仕事や運動で体を鍛えていますので、体力には自信があります。",
+        "furigana": "はい、あります。まいにちの しごとや うんどうで からだを きたえていますので、たいりょくには じしんが あります。",
+        "arti_jawaban": "Ya, saya punya. Saya melatih tubuh dengan bekerja dan berolahraga setiap hari, jadi saya percaya diri dengan kekuatan fisik saya."
+    },
+    {
+        "no": 28,
+        "pertanyaan_asli": "いままで がんばっている りゆうは なんですか",
+        "arti_pertanyaan": "Apa alasan kamu bersemangat hingga saat ini?",
+        "jawaban_jepang": "愛する家族の生活を良くしたいからです。どんなに厳しくても全力で取り組みます。",
+        "furigana": "あいする かぞくの せいかつを よくしたいからです。どんなに きびしくても ぜんりょくで とりくみます。",
+        "arti_jawaban": "Karena saya ingin memperbaiki kehidupan keluarga tercinta. Seberat apa pun pekerjaannya, saya akan melakukannya dengan sepenuh tenaga."
+    },
+    {
+        "no": 29,
+        "pertanyaan_asli": "じこしょうかいを おねがいします",
+        "arti_pertanyaan": "Tolong perkenalkan diri Anda.",
+        "jawaban_jepang": "はい。［Nama］と申します。インドネシアの［Asal Daerah］から来ました。［Umur］歳です。本日はよろしくお願いします。",
+        "furigana": "はい。［Nama］と もうします。インドネシアの［Asal Daerah］から きました。［Umur］さいです。ほんじつは よろしく おねがいします。",
+        "arti_jawaban": "Ya. Nama saya [Nama]. Saya berasal dari [Asal Daerah], Indonesia. Umur saya [Umur] tahun. Mohon bimbingannya hari ini."
+    },
+    {
+        "no": 30,
+        "pertanyaan_asli": "あなたのたんしょ（じゃくてん）は なんですか",
+        "arti_pertanyaan": "Apa kelemahan (kekurangan) Anda?",
+        "jawaban_jepang": "私の短所は、紙に書かないと、掛け算と割り算の計算が苦手なことです。",
+        "furigana": "わたしの たんしょは、かみに かかないと、かけざんと わりざんの けいさんが にがてなことです。",
+        "arti_jawaban": "Kelemahan saya adalah kurang bisa berhitung perkalian dan pembagian jika tidak menuliskannya di kertas (tanpa coret-coretan)."
+    },
+    {
+        "no": 31,
+        "pertanyaan_asli": "にほんの げんばは きびしいですが、おこられたら どうしますか",
+        "arti_pertanyaan": "Lokasi kerja di Jepang itu keras/disiplin, jika Anda dimarahi apa yang akan Anda lakukan?",
+        "jawaban_jepang": "自分の間違いを素直に認めて謝ります。そして、同じ間違いを二度としないようにメモを取ります。",
+        "furigana": "じぶんの まちがいを すなおに みとめて あやまります。そして、おなじ まちがいを にどと しないように メモを とります。",
+        "arti_jawaban": "Saya akan jujur mengakui kesalahan dan meminta maaf. Lalu, saya akan mencatatnya agar tidak mengulangi kesalahan yang sama kedua kalinya."
+    },
+    {
+        "no": 32,
+        "pertanyaan_asli": "ストレスがまったとき、どうやって かいしょうしますか",
+        "arti_pertanyaan": "Saat merasaた stres, bagaimana cara Anda menghilangkannya?",
+        "jawaban_jepang": "十分な睡眠をとり、休みの日に好きなアニメを見たり、運動をしてリフレッシュします。",
+        "furigana": "じゅうぶんな すいみんを とり、やすみの ひに すきな アニメを みたり、うんどうを して リフレッシュします。",
+        "arti_jawaban": "Saya akan tidur yang cukup, dan saat hari libur saya menonton anime kesukaan atau berolahraga untuk menyegarkan pikiran."
+    },
+    {
+        "no": 33,
+        "pertanyaan_asli": "けんせつの しごとで いちばん たいせつなことは なんだと おもいますか",
+        "arti_pertanyaan": "Menurut Anda, apa hal yang paling penting dalam pekerjaan konstruksi?",
+        "jawaban_jepang": "「安全第一」だと思います。ルールを守り、チームとよくコミュニケーションをとることが大切です。",
+        "furigana": "「あんぜんだいいち」だと おもいます。ルールを まもり、チームと よく コミュニケーションを とるこどが たいせつです。",
+        "arti_jawaban": "Saya rasa 'Keselamatan Nomor Satu'. Mematuhi aturan dan berkomunikasi dengan baik bersama tim adalah hal yang sangat penting."
+    },
+    {
+        "no": 34,
+        "pertanyaan_asli": "さいごに、なにか しつもんは ありますか",
+        "arti_pertanyaan": "Terakhir, apakah ada pertanyaan?",
+        "jawaban_jepang": "はい、質問があります。寮や、自転車などの交通手段は用意していただけますか。",
+        "furigana": "はい、しつもんが あります。りょうや、じてんしゃなどの こうつうしゅだんは よういして いただけますか。",
+        "arti_jawaban": "Ya, ada pertanyaan. Apakah saya mendapatkan asrama dan alat transportasi seperti sepeda misalnya?"
+    }
+]
